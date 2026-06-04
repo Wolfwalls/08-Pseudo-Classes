@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      a:hover {
+        color: lightblue;
+        font-size: 1.1em;
+      }
+
+      a:active {
+        color: darkblue;
+        font-size: 1.1em;
+      }
+
+      a:visited {
+        color: gray;
+      }
+
+      a:link {
+        color: skyblue;
+      }
+      .animal {
+        font-weight: bold;
+        color: purple;
+      }
+      /*Looks at all elements with calss of animal then only targets ones that don't have the awesome tag.*/
+      .animal:not(.awesome) {
+        color: orange;
+        text-decoration: line-through;
+      }
+      .animal:last-child {
+        font-size: 2em;
+      }
+      .animal:nth-child(6) {
+        color: teal;
+      }
+      .animal:nth-child(even) {
+        background-color: lightblue;
+      }
+      /*
+Selector What It Selects
+li:nth-child(2) The second item
+li:nth-child(odd) All odd-numbered items
+li:nth-child(even) All even-numbered items
+li:nth-child(3n) Every 3rd item (3, 6, 9…)
+li:nth-child(3n+1) Every 3rd item starting at 1 (1, 4, 7…)
+*/
+    </style>
+  </head>
+  <body>
+    <div>
+      <h1>PseudoClasses</h1>
+      <p>
+        A pseudo-class is a keyword added to a css selector that efines a
+        special state of the element
+      </p>
+      <h2>Example:</h2>
+      <button id="btn1">Hover Me!</button>
+      <p><a href="#">I'm a link for styling</a></p>
+      <ul>
+        <li class="animal">Cow</li>
+        <li class="animal awesome">Dog</li>
+        <li class="animal awesome">Cat</li>
+        <li class="animal awesome">Axolotl</li>
+        <li class="animal awesome">Turtle</li>
+        <li class="animal awesome">Platypus</li>
+        <li class="animal awesome">Duck</li>
+        <li class="animal">Levi</li>
+        <li class="animal awesome">Tiger</li>
+      </ul>
+    </div>
+  </body>
+</html>

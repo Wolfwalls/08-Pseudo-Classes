@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      /*this is a pseudo element*/
+      #p1::first-letter {
+        color: rgb(2, 173, 116);
+        font-size: 2em;
+      }
+      div > .para:first-child::first-letter {
+        font-size: 2em;
+      }
+      .para:nth-child(2)::first-line {
+        text-transform: uppercase;
+      }
+      p::selection {
+        color: orange;
+        background-color: blueviolet;
+      }
+
+      li.done::marker {
+        content: "🐺";
+      }
+      #videogames > li::before {
+        content: "💀";
+      }
+
+      #videogames > li::after {
+        content: "🎮💣";
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Pseudo Elements</h1>
+    <p id="p1">
+      A pseudo-element is a special keyword in CSS that lets you style a
+      specific part of a HTML element
+    </p>
+    <ul id="videogames">
+      <li class="done">Hollow Knight</li>
+      <li>Hollow Knight:SilkSong</li>
+      <li>Dead Cells</li>
+      <li class="done">UltraKill</li>
+    </ul>
+    <div>
+      <p class="para">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Aperiam error
+        ipsa vero neque sit incidunt itaque labore voluptas dolorem
+        reprehenderit.
+      </p>
+      <p class="para">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Aperiam error
+        ipsa vero neque sit incidunt itaque labore voluptas dolorem
+        reprehenderit.
+      </p>
+      <p class="para">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Aperiam error
+        ipsa vero neque sit incidunt itaque labore voluptas dolorem
+        reprehenderit.
+      </p>
+      <p class="para">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Aperiam error
+        ipsa vero neque sit incidunt itaque labore voluptas dolorem
+        reprehenderit.
+      </p>
+      <p class="para">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Aperiam error
+        ipsa vero neque sit incidunt itaque labore voluptas dolorem
+        reprehenderit.
+      </p>
+      <p class="para">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Aperiam error
+        ipsa vero neque sit incidunt itaque labore voluptas dolorem
+        reprehenderit.
+      </p>
+      <details>Hello Lol</details>
+    </div>
+  </body>
+</html>
